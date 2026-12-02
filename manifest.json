@@ -3,13 +3,25 @@
   "name": "Load SPFx Debug",
   "version": "1.0.0",
   "description": "Toggles ?loadSPFX=true&debugManifestsFile=https://localhost:4321/temp/build/manifests.js on the current SharePoint page.",
+  "icons": {
+    "16": "icon.png",
+    "32": "icon.png",
+    "48": "icon.png",
+    "128": "icon.png"
+  },
   "permissions": ["activeTab"],
   "background": {
     "service_worker": "background.js",
     "scripts": ["background.js"]
   },
   "action": {
-    "default_title": "Load SPFx debug manifests"
+    "default_title": "Load SPFx debug manifests",
+    "default_icon": {
+      "16": "icon.png",
+      "32": "icon.png",
+      "48": "icon.png",
+      "128": "icon.png"
+    }
   },
   "commands": {
     "_execute_action": {
