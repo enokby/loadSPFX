@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "Load SPFx Debug",
+  "version": "1.0.0",
+  "description": "Toggles ?loadSPFX=true&debugManifestsFile=https://localhost:4321/temp/build/manifests.js on the current SharePoint page.",
+  "permissions": ["activeTab"],
+  "background": {
+    "service_worker": "background.js",
+    "scripts": ["background.js"]
+  },
+  "action": {
+    "default_title": "Load SPFx debug manifests"
+  },
+  "commands": {
+    "_execute_action": {
+      "suggested_key": { "default": "Alt+Shift+D" },
+      "description": "Toggle SPFx debug mode"
+    }
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "load-spfx-debug@local",
+      "strict_min_version": "121.0"
+    }
+  }
+}
